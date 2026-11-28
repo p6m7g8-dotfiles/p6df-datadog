@@ -47,7 +47,7 @@ p6df::modules::datadog::langs() {
 
   uv tool install datadog
   gem install dogapi
-  go get github.com/DataDog/datadog-go
+  go mod download github.com/DataDog/datadog-go@latest
   npm install datadog-metrics
   luarocks install datadog
   cpanm WebService::DataDog
